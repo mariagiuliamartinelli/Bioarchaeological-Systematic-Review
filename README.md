@@ -92,7 +92,3 @@ Represents site/period-level records with 10 columns:
 - `Periodo_cronologico`: Text string indicating temporal intervals (parsed automatically).
 - `Sito` & `Paese`: Location details.
 - Sample sizes: `Popolazione_Totale`, `Non_adulti`, `Adulti`.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
